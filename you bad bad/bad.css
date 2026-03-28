@@ -1,0 +1,97 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+}
+
+
+
+/* let my footer keep on down */
+
+body {
+    padding: 0px;
+    margin: 0px;
+    background-image: url(../images/pixil-frame-1.png);
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #6980c4;
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    z-index: 6;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* header ^ */
+
+h1 {
+    font-size: 80px;
+    font-family: piexl;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    color: rgb(110, 117, 245);
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    font-family: piexl;
+    padding: 0px;
+    margin: 0px;
+}
+
+footer {
+    background-color: #6980c4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* body text ^ */
+
+@font-face {
+    font-family: piexl;
+    src: url(../font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(../font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.oomg{
+  display: flex;
+  justify-content: space-between;
+}

@@ -1,0 +1,115 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: #f5f5ed;
+    background-image: url(images/pixil-frame-0.png);
+    background-size: cover;
+}
+
+/* background ^^ */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #6980c4;
+    position: sticky;
+    top: 0;
+    background: black;
+    padding: 20px;
+
+    /* background-image: url(images/a.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: repeat; */
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+
+/* header ^^ */
+
+h1 {
+    font-size: 150px;
+    font-family: piexl;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    color: rgb(47, 54, 153);
+}
+
+h2 {
+    margin: 10px;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    font-family: piexl2;
+    color: rgb(6, 38, 60);
+}
+
+h3 {
+    color: #f5f5ed;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    font-family: piexl2;
+    padding: 0px;
+    margin: 0px;
+}
+
+h4 {
+    margin-right: 310px;
+    margin-top: -98px;
+    font-family: piexl;
+    font-size: 40px;
+    color: #f5f5ed;
+}
+
+h5 {
+    margin-left: 350px;
+    margin-top: -70px;
+    font-family: piexl;
+    font-size: 40px;
+    color: #f5f5ed;
+}
+
+footer {
+    background-color: #6980c4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* text ^^ */
+
+@font-face {
+    font-family: piexl;
+    src: url(./font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(./font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font ^^ */

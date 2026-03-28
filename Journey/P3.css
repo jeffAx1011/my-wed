@@ -1,0 +1,158 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    z-index: 6;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* header */
+
+@font-face {
+    font-family: piexl;
+    src: url(../font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(../font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font */
+
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: #f5f5ed;
+    background-image: url(../images/pixil-frame-8.png);
+    background-size: cover;
+    backdrop-filter: blur(1.5px);
+}
+
+footer {
+    background-color: #6980c4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 70px;
+    font-family: piexl;
+    color: #6980c4;
+}
+
+h2 {
+    font-size: 65px;
+    font-family: piexl;
+    margin: 5px;
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+    padding: 5px;
+    background: rgba(244, 236, 255, 0.604);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+
+}
+
+h3 {
+    font-size: 48px;
+    font-family: piexl2;
+    margin: 10px;
+    padding-left: 10px;
+    max-width: 800px;
+    text-align: justify;
+    color: rgb(6, 38, 60);
+    z-index: 2;
+}
+
+#mouse {
+    font-size: 65px;
+    font-family: piexl;
+    color: rgb(47, 54, 153);
+    margin-top: -30px;
+    margin-left: 13px;
+}
+
+#arrow {
+    margin-right: 50px;
+}
+
+#back-arrow {
+    margin-left: 50px;
+}
+
+#next {
+    position: absolute;
+    left: 600px;
+}
+
+.Angry {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#elise1 {
+    position: absolute;
+    right: 300px;
+}
+
+#elise2 {
+    position: absolute;
+    right: 100px;
+    top: 350px;
+}
+
+#elise3 {
+    position: absolute;
+    right: 300px;
+    top: 1160px;
+}
+
+#haru1 {
+    position: absolute;
+      top: 116s0px;
+    right: 208px;
+}
+
+#haru2 {
+    position: absolute;
+    right: 200px;
+    top: 450px;
+}
+
+html {
+  cursor: url("../images/elise.cur"), auto;
+}

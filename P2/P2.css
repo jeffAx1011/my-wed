@@ -1,0 +1,88 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    z-index: 2;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* header */
+
+@font-face {
+    font-family: piexl;
+    src: url(../font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(../font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font */
+
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: #f5f5ed;
+    background-image: url(../images/pixil-frame-3.png);
+    background-size: cover;
+}
+
+footer {
+    background-color: #6980c4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 1000px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+}
+
+h1{
+    font-size: 65px;
+    font-family: piexl;
+}
+
+h2{
+    font-size: 45px;
+    font-family: piexl2;
+    text-align: justify;
+}
+
+b{color: rgb(47, 54, 153);}
+
+html {
+  cursor: url("../images/elise.cur"), auto;
+}

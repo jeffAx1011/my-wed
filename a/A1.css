@@ -1,0 +1,121 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    z-index: 6;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* header */
+
+@font-face {
+    font-family: piexl;
+    src: url(../font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(../font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+.container {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+}
+
+section {
+    height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+}
+
+h1 {
+    font-size: 110px;
+    font-family: piexl;
+    margin: 5px;
+}
+
+.page1 {
+    background-image: url(../images/pixil-frame-10.png);
+    background-size: 100%;
+}
+
+.page2 {
+    background-image: url(../images/pixil-frame-9.png);
+    background-size: 100%;
+}
+
+.page3 {
+    background-image: url(../images/pixil-frame-11.png);
+    background-size: 100%;
+}
+
+h3 {
+    font-size: 55px;
+    font-family: piexl2;
+    text-align: justify;
+    margin: 70px;
+}
+
+.page1 b{
+    font-size: 75px;
+    font-family: piexl2;
+    color: rgb(47, 54, 153);
+}
+
+h2 {
+    font-size: 55px;
+    font-family: piexl2;
+    text-align: center;
+}
+
+.page3 b{
+    font-size: 110px;
+    font-family: piexl2;
+}
+
+html {
+  cursor: url("../images/elise.cur"), auto;
+}
